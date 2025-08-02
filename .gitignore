@@ -1,0 +1,33 @@
+# Rust
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+*.log
+*.md.bak
+*.html.bak
+*.json.bak
+
+# Test outputs
+/test-logs/results/
+/reports/
+/output/
+
+# Environment
+.env
+.env.local
+
+# NPM (if any JavaScript tooling)
+node_modules/
+package-lock.json
